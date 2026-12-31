@@ -26,6 +26,13 @@ I missed my 10% savings target. Another shortcut taught me why I count correct f
 
 ## Selected work
 
+<a href="https://box.sheshlabs.com/"><img align="left" width="88" src="https://raw.githubusercontent.com/SheshLabs/SheshBox/main/public/favicon.svg" alt="Open SheshBox"></a>
+
+**[SheshBox](https://box.sheshlabs.com/)**<br>
+I built [250 browser tools](https://github.com/SheshLabs/SheshBox/blob/main/docs/tools.md) for files I’d rather keep on my device. I can reorder a PDF or resize, watermark and convert a batch of photos without uploading them. [Source and offline checks](https://github.com/SheshLabs/SheshBox)
+
+<br clear="left">
+
 <a href="https://armsb.sheshlabs.com/work/unnao-360/"><img align="left" width="88" src="./unnao-360.png" alt="Unnao 360"></a>
 
 **[Unnao 360](https://armsb.sheshlabs.com/work/unnao-360/)**<br>
