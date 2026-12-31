@@ -7,15 +7,22 @@
 
 I’m Ananya, a student, developer and writer. I founded [Shesh Labs](https://www.sheshlabs.com/) to explore [new AI architectures](https://www.sheshlabs.com/research#roadmap) that could solve harder problems on hardware more people can afford.
 
-## 1.01x
+## [1.01x](https://github.com/SheshLabs/1.01x)
 
-<a href="https://armsb.sheshlabs.com/work/1-01x/"><img align="right" width="19%" src="./1-01x.svg" alt="How 1.01x works"></a>
+<a href="https://armsb.sheshlabs.com/work/1-01x/"><img align="right" width="19%" src="./1-01x.svg" alt="Explore 1.01x on my portfolio"></a>
 
-If I add a failing test without changing the code it tests, should a coding agent run the type checker again? I’m building [1.01x](https://armsb.sheshlabs.com/work/1-01x/) to help agents decide when to call a tool and when an earlier result still holds.
+If I add a failing test without changing the package it tests, should a coding agent run the type checker again? I built a [Python controller](https://github.com/SheshLabs/1.01x/blob/main/repairs/reuse.py) that tracks which files each check depends on and reuses the result when those inputs stay the same.
 
-We tested that question on [16 Python bugs](https://www.sheshlabs.com/repository-checks). When we added the test before the patch, 1.01x used **9.09% less CPU time per correct fix** than rerunning every check. Both approaches solved the same 40 of 48 cases. When the test was already there, the saving disappeared.
+At Shesh Labs, we ran [336 repair trials on 16 Python bugs](https://www.sheshlabs.com/repository-checks). A local Qwen2.5-Coder-1.5B model chose from three patches. I compared 1.01x with rerunning every check. Both got **40 of 48 fixes right** in each workflow.
 
-[Replay a repair](https://www.sheshlabs.com/repository-checks#trace) · [Code and data](https://www.sheshlabs.com/repository-checks#reproduce) · [Debugging demo](https://armsb.sheshlabs.com/work/1-01x/#example)
+| Starting point | Type checks (rerun → reuse) | CPU time per correct fix |
+| --- | ---: | ---: |
+| Add a failing test | 171 → 123 | **9.09% less** |
+| Test already present | 123 → 123 | **0.85% more** |
+
+I missed my 10% savings target. Another shortcut taught me why I count correct fixes. Reusing results by command name alone made all 48 attempts look successful. Only 21 passed independent checks.
+
+**[Public repository](https://github.com/SheshLabs/1.01x)** · [Benchmark data](https://github.com/SheshLabs/1.01x/tree/main/benchmarks) · [Verify offline](https://github.com/SheshLabs/1.01x#verify-the-results) · [Compare workflows](https://armsb.sheshlabs.com/work/1-01x/#benchmark) · [Replay a repair](https://www.sheshlabs.com/repository-checks#trace)
 
 ## Selected work
 
