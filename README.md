@@ -47,7 +47,7 @@ A Friday evening call in Los Angeles can land on Saturday morning in Unnao. I bu
 
 <br clear="left">
 
-<a href="https://github.com/armsbh/EnterpriseRouter"><img align="left" width="88" src="./router.svg" alt="Enterprise Cloud Router source"></a>
+<a href="https://github.com/armsbh/EnterpriseRouter"><img align="left" width="88" src="./enterprise-router.png" alt="Enterprise Cloud Router"></a>
 
 **[Enterprise Cloud Router](https://github.com/armsbh/EnterpriseRouter)**<br>
 I wrote [three agents in Python](https://github.com/armsbh/EnterpriseRouter/blob/main/app.py#L38-L65) to turn a client brief into a cloud architecture proposal. The Streamlit prototype lets you trace each agent’s assumptions.
