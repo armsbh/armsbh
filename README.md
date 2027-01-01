@@ -40,6 +40,13 @@ A print shop in my hometown told me how easily orders get mixed up in a rush. I 
 
 <br clear="left">
 
+<a href="https://armsb.sheshlabs.com/unambig/"><img align="left" width="88" src="https://raw.githubusercontent.com/armsbh/unambig/main/web/mark.svg" alt="Open unambig"></a>
+
+**[unambig](https://armsb.sheshlabs.com/work/unambig/)**<br>
+A Friday evening call in Los Angeles can land on Saturday morning in Unnao. I built unambig to catch mix-ups like that in messages, calendar invites and spreadsheets. [Live demo](https://armsb.sheshlabs.com/unambig/) · [GitHub repo](https://github.com/armsbh/unambig)
+
+<br clear="left">
+
 <a href="https://github.com/armsbh/EnterpriseRouter"><img align="left" width="88" src="./router.svg" alt="Enterprise Cloud Router source"></a>
 
 **[Enterprise Cloud Router](https://github.com/armsbh/EnterpriseRouter)**<br>
